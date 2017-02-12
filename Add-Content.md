@@ -33,6 +33,10 @@ Paragraph
 
 Paragraph
 
+<a href="your-link-here.html">Link Name</a>
+
+<img class="post-image" src="{{ site.url }}/images/image-name.jpg" alt="{{ page.title }}">
+
 ```
 
 ## Step 5
