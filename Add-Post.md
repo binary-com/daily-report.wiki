@@ -1,4 +1,4 @@
-If your post contain images, you should upload images first.
+If your post contain images, you should upload images before adding new post.
 
 <a href="https://github.com/binary-com/daily-report/tree/master/_posts">You can add post using GitHub Web Interface here</a>
 
