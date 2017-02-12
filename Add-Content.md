@@ -14,6 +14,7 @@ Create New File
 Name Your File...
 
 > YYYY-MM-DD-file-name-here.md
+#### Make sure your file ends with .md
 
 ## Step 4
 
