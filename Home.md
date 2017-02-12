@@ -32,5 +32,5 @@ Paragraph
 ## Add Button as link
 
 ```html
-<a class="button" href="your-link-here"><span>Button Link Name</span></a>
+<a class="button" href="your-link-here.html"><span>Button Link Name</span></a>
 ```
