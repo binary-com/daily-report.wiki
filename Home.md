@@ -15,7 +15,4 @@ Paragraph
 
 Paragraph
 
-<a href="">Some link</a>
-
-<img class="post-image" src="{{ "/images/2017-01-31_06-53-40.jpg" | relative_url }}" alt="{{ page.title }}">
 ```
