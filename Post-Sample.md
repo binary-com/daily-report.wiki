@@ -1,8 +1,9 @@
 ## Save as
 
-2017-01-31-Dollar-Rattled-as-Trump-Doubles-Down-on-Ban.md
-
 Save new post as *YYYY-MM-DD-name-here.md*
+
+#### Example
+2017-01-31-Dollar-Rattled-as-Trump-Doubles-Down-on-Ban.md
 
 
 ```html
