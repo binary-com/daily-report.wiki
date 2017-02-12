@@ -1,6 +1,4 @@
-Save new post as *YYYY-MM-DD-name-here.md*
-
-#### Example
+#### File Name
 2017-01-31-dollar-rattled-as-trump-doubles-down-on-ban.md
 
 ## Template
