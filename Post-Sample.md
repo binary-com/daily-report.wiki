@@ -7,36 +7,32 @@ Save new post as *YYYY-MM-DD-name-here.md*
 ```html
 ---
 layout: post
-title: "Jan 31st 2017: Dollar Rattled as Trump Doubles Down on Ban"
+title: "Feb 10th 2017: Dollar Rallies as Trump Moots Tax Cut"
 language: en
 ---
 ## Morning Report: 07.00 London
 
-This morning, the US dollar continues to struggle after a volatile session yesterday. The dollar has been unsettled by Trump’s travel ban and the ensuing chaos, though this has not turned to outright negativity just yet.
+This morning, the US dollar is unchanged after solid gains yesterday on the back of Trump’s mooted tax cuts.
 
-Against the yen, the dollar has struggled in particular, with the USD/JPY heading back towards the lows and other yen pairs are following suit. The yen has found favour as a safe harbour play, especially as the BoJ opted to keep rates on hold yesterday.
+The yen pairs have been the big gainers as the yen softens. The AUD/ JPY is the start performer, up 0.70%, this comes after Chinese trade balance rose more than expected. The GBP/ JPY is up 0.56%, with the EUR/ JPY up 0.46%.
 
-The pound has underperformed so far this week, with the GBP/JPY down 1.72% so far this week and the EUR/GBP making gains.
+The dollar pairs are mixed again with the AUD/ USD the top performer and the EUR/ USD lagging as Greek debt negotiations stumble forward.
 
 ## Coming up today
 
-Coming up today, we have German retail sales at 07.00.
+Coming up today, we have UK manufacturing production at 09.30. Goods trade balance is released at the same time.
 
-This is followed by ECB president Draghi speaking at 08.00, with Spanish Flash CPI at the same time.
+At 13.30, we get Canadian employment change and unemployment rate. US import prices are released at the same time.
 
-At 10.00, we get European CPI flash estimate and preliminary flash GDP.
-
-Canadian GDP follows at 13.30, with RMPI at the same time.
-
-Chicago PMI is released at 14.45, with US CB consumer confidence at 15.00.
+At 15.00, we get preliminary UoM customer sentiment.
 
 ## Trade Idea
 
-The pound has struggled this week as the headline US trade deal now looks like it could come with some difficult strings attached. The GBP/JPY is looking particularly weak as the yen gains momentum.
+The euro has underperformed once again as familiar fault lines emerge. Meanwhile, the Australian dollar continues to outperform, putting pressure on the EUR/ AUD.
 
-<img class="post-image" src="{{ "/images/2017-01-31_06-55-03.jpg" | relative_url }}" alt="{{ page.title }}">
+<img class="post-image" src="{{ site.url }}/images/2017-02-10_06-57-19.jpg" alt="{{ page.title }}">
 
-<a href="%LINK%%?currency=GBP&amp;market=forex&amp;underlying=frxGBPJPY&amp;formname=higherlower&amp;duration_amount=14&amp;duration_units=d&amp;amount=10&amp;amount_type=payout&amp;expiry_type=duration&amp;barrier=140" target="_blank">A good way to play this is a LOWER trade predicting that the GBP/JPY closes below 140.00 in 14 days for a potential return of 199%.</a>
+<a href="%LINK%%?currency=GBP&amp;market=major_pairs&amp;duration_amount=14&amp;duration_units=d&amp;amount=10&amp;amount_type=payout&amp;expiry_type=duration&amp;underlying=frxEURAUD&amp;formname=higherlower&amp;barrier=1.3900" target="_blank">A good way to play this is a LOWER trade predicting that the EUR/AUD will close below 1.3900 in 14 days for a potential return of 122%.</a>
 
-<img class="post-image" src="{{ "/images/2017-01-31_06-53-40.jpg" | relative_url }}" alt="{{ page.title }}">
+<img class="post-image" src="{{ site.url }}/images/2017-02-10_06-58-07.jpg" alt="{{ page.title }}">
 ```
