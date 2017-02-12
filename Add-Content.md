@@ -1,6 +1,6 @@
 <a href="https://github.com/binary-com/daily-report/tree/master/_posts">You can add post using GitHub Web Interface here</a>
 
-<a href="https://github.com/WGBH/pbucore/wiki/Contributing-to-the-project-through-Github-web-interface">GitHub web interface Docs</a>
+> <a href="https://github.com/WGBH/pbucore/wiki/Contributing-to-the-project-through-Github-web-interface">GitHub web interface Docs</a>
 
 ## Step 1
 Select Language
