@@ -9,6 +9,8 @@ Copy this template and change content.
 
 Make sure image has correct name and its extension (.jpg / .png)
 
+<a href="https://dailyreport.binary.com/2017/02/10/Dollar-Rallies-as-Trump-Moots-Tax-Cut.html">Template Preview</a>
+
 ```html
 ---
 layout: post
