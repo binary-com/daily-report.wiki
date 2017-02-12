@@ -15,7 +15,9 @@ Name Your File...
 
 > YYYY-MM-DD-file-name-here.md
 
+
 > Important - post must have unique name
+
 
 > Important - Make sure your file ends with .md
 
