@@ -17,9 +17,6 @@ Paragraph
 
 ```
 
-## Upload images
-<a href="https://github.com/binary-com/daily-report/tree/master/images">Upload or select image to add to your post</a>
-
 ## Add images
 
 ```html
