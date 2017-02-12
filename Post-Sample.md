@@ -1,3 +1,10 @@
+## Save as
+
+2017-01-31-Dollar-Rattled-as-Trump-Doubles-Down-on-Ban.md
+
+Note the starting date format *YYYY-MM-DD-name-here.md*
+
+
 ```html
 ---
 layout: post
