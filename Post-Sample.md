@@ -3,7 +3,9 @@
 
 ## Using this post as template
 
-Copy this post and change content (and file name). 
+Copy this post and change content and file name. 
+
+#### Important - post must have unique name
 
 Make sure images have correct names and extensions (.jpg / .png)
 
