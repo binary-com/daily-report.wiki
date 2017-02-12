@@ -1,7 +1,5 @@
 ## Step 1
 
-Upload image here:
-
 <a href="https://github.com/binary-com/daily-report/tree/master/images">Upload or select image to add to your post</a>
 
 ## Step 2
