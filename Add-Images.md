@@ -1,11 +1,12 @@
 ## Step 1
-Add image to the repo here:
+
+Upload image here:
 
 <a href="https://github.com/binary-com/daily-report/tree/master/images">Upload or select image to add to your post</a>
 
 ## Step 2
 
-copy the code below and replace image name and its extension.
+copy this code and replace image name (and its extension if needed).
 
 ```html
 <img class="post-image" src="{{ site.url }}/images/image-name.jpg" alt="{{ page.title }}">
