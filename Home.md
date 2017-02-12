@@ -17,7 +17,7 @@ Paragraph
 
 ```
 
-## Add images
+## Add image
 
 ```html
 <img class="post-image" src="{{ site.url }}/images/your-image-name.jpg" alt="{{ page.title }}">
