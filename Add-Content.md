@@ -19,7 +19,7 @@ Name Your File...
 
 copy / paste code below and edit its content
 
-#### No need for html, just follow the sample below 
+#### No need for extra html, just follow the sample below 
 
 ```html
 ---
