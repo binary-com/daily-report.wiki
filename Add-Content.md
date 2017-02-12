@@ -11,9 +11,13 @@ Create New File
 
 ## Step 3
 
-Name Your File..
+Name Your File...
 
 > YYYY-MM-DD-file-name-here.md
+
+## Step 4
+
+copy / paste code below and edit its content
 
 #### No need for html, just follow the sample below 
 
