@@ -16,4 +16,4 @@ copy / paste this code
 image-name.jpg
 ```
 
-Replace image name (and its extension if needed).
+Replace image name and its extension if needed, eg .jpg / .png. svg ...
