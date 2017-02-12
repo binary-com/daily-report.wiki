@@ -7,7 +7,7 @@
 copy / paste this code
 
 ```html
-<img class="post-image" src="{{ site.url }}/images/image-name.jpg" alt="{{ page.title }}">
+<img src="{{ site.url }}/images/image-name.jpg" alt="{{ page.title }}">
 ```
 
 ## Replace only image property
