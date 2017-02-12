@@ -1,5 +1,3 @@
-## Add content
-
 You can add post using GitHub Web Interface <a href="https://github.com/binary-com/daily-report/tree/master/_posts">here</a>
 
 ## Step 1
