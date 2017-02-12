@@ -1,4 +1,9 @@
 ```html
+---
+layout: post
+title: "Jan 31st 2017: Dollar Rattled as Trump Doubles Down on Ban"
+language: en
+---
 ## Morning Report: 07.00 London
 
 This morning, the US dollar continues to struggle after a volatile session yesterday. The dollar has been unsettled by Trump’s travel ban and the ensuing chaos, though this has not turned to outright negativity just yet.
