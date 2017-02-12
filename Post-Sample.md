@@ -3,9 +3,9 @@
 
 ## Using this post as template
 
-Copy this template and change content and file name. 
+Copy this post and change content (and file name). 
 
-Make sure images have correct names and its extensions (.jpg / .png)
+Make sure images have correct names and extensions (.jpg / .png)
 
 > <a href="https://dailyreport.binary.com/2017/02/10/Dollar-Rallies-as-Trump-Moots-Tax-Cut.html">Click here to see Template Preview</a>
 
