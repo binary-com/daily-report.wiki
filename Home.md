@@ -20,7 +20,7 @@ Paragraph
 ## Add images
 
 ```html
-<img class="post-image" src="{{ "/images/your-image-name-here.jpg" | relative_url }}" alt="{{ page.title }}">
+<img class="post-image" src="{{ site.url }}/images/your-image-name.jpg" alt="{{ page.title }}">
 ```
 
 ## Add link
