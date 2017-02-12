@@ -4,14 +4,16 @@
 
 ## Step 2
 
-copy this code and replace image name (and its extension if needed).
+copy / paste this code
 
 ```html
 <img class="post-image" src="{{ site.url }}/images/image-name.jpg" alt="{{ page.title }}">
 ```
 
-## Replace only image value
+## Replace only image property
 
 ```html
 image-name.jpg
 ```
+
+Replace image name (and its extension if needed).
