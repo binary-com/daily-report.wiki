@@ -1,7 +1,7 @@
 #### File Name
 2017-01-31-dollar-rattled-as-trump-doubles-down-on-ban.md
 
-## Template
+## Using this template
 
 Copy this template and change content. 
 
