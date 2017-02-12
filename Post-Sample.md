@@ -3,6 +3,11 @@ Save new post as *YYYY-MM-DD-name-here.md*
 #### Example
 2017-01-31-dollar-rattled-as-trump-doubles-down-on-ban.md
 
+## Template
+
+Copy this template and change content. 
+
+Make sure image has correct name and its extension (.jpg / .png)
 
 ```html
 ---
