@@ -17,8 +17,10 @@ Paragraph
 
 ```
 
-## Add images
+## Upload images
 <a href="https://github.com/binary-com/daily-report/tree/master/images">Upload or select image to add to your post</a>
+
+## Add images
 
 ```html
 <img class="post-image" src="{{ site.url }}/images/your-image-name.jpg" alt="{{ page.title }}">
