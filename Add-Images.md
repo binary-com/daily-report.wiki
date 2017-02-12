@@ -5,6 +5,10 @@
 ## Step 2
 
 copy this code and replace image name (and its extension if needed).
+```html
+image-name.jpg
+```
+
 
 ```html
 <img class="post-image" src="{{ site.url }}/images/image-name.jpg" alt="{{ page.title }}">
