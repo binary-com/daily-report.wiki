@@ -26,7 +26,7 @@ Paragraph
 ## Add link
 
 ```html
-<a href="your-link-here">Link Name</a>
+<a href="your-link-here.html">Link Name</a>
 ```
 
 ## Add Button as link
