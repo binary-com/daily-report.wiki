@@ -1,4 +1,4 @@
-You can add post using GitHub Web Interface <a href="https://github.com/binary-com/daily-report/tree/master/_posts">here</a>
+<a href="https://github.com/binary-com/daily-report/tree/master/_posts">You can add post using GitHub Web Interface here</a>
 
 ## Step 1
 Select Language
