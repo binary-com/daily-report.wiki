@@ -25,7 +25,7 @@ Name Your File...
 
 ## Step 4
 
-copy / paste code below and edit its content
+copy / paste code below and edit or add content
 
 #### No need for extra html, just follow the sample below 
 
